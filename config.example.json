@@ -1,0 +1,4 @@
+{
+  "discord_webhook_url": "PASTE_YOUR_DISCORD_WEBHOOK_URL_HERE",
+  "poll_interval_minutes": 10
+}

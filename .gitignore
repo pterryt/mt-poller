@@ -1,3 +1,7 @@
 .codex
 handoff.md
 goal.md
+config.json
+state.json
+__pycache__/
+*.pyc
